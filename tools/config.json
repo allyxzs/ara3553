@@ -1,0 +1,33 @@
+{
+ "n": 3553,
+ "name": "Street Photography Print Planner",
+ "function": "plans printing street frames: megapixels needed, paper area, long-edge pixels and aspect ratio",
+ "palette": "#e2e8f0",
+ "layout": "pilltop",
+ "port": 35530,
+ "defaults": [
+  30.0,
+  20.0,
+  300.0,
+  5.0
+ ],
+ "result": [
+  8.37,
+  0.3,
+  3543.31,
+  1.5
+ ],
+ "inputs": [
+  "Print width (cm)",
+  "Print height (cm)",
+  "Resolution (DPI)",
+  "Copies"
+ ],
+ "outputs": [
+  "Megapixels needed",
+  "Paper area, all copies (m2)",
+  "Long-edge pixels",
+  "Aspect ratio (w/h)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"34\" width=\"26\" height=\"72\" fill=\"#e2e8f0\"/><rect x=\"50\" y=\"18\" width=\"26\" height=\"88\" fill=\"#e2e8f0\" opacity=\".7\"/><rect x=\"84\" y=\"46\" width=\"24\" height=\"60\" fill=\"#e2e8f0\" opacity=\".5\"/></svg>"
+}
