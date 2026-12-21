@@ -1,0 +1,10 @@
+name: ara3553
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Street Photography Print Planner — plans printing street frames: megapixels needed, paper area, long-edge pixels and aspect ratio (ARA 3553, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3553:
+    main: src/main.cr
